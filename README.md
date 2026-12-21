@@ -1,10 +1,27 @@
+<p align="center"><img src="assets/banner.svg" alt="awesome-robot-learning-environments: Simulators, environments and benchmarks for robot learning. Six small gridworlds run in parallel, each with an agent stepping around walls to a goal." width="100%"></p>
+
 # Awesome Robot Learning Environments
 
-A curated list of open source physics simulators, reinforcement- and imitation-learning environments, benchmarks, training frameworks, sim-to-real tools, datasets and papers for embodied and robot learning.
+**A curated list of open source physics simulators, reinforcement- and imitation-learning environments, benchmarks, training frameworks, sim-to-real tools, datasets and papers for embodied and robot learning.**
+
+[![Links](https://github.com/darg-labs/awesome-robot-learning-environments/actions/workflows/links.yml/badge.svg)](https://github.com/darg-labs/awesome-robot-learning-environments/actions/workflows/links.yml)
+
+[Contents](#contents) · [Disclosure](#disclosure) · [Contributing](#contributing) · [Suggest an entry](https://github.com/darg-labs/awesome-robot-learning-environments/issues/new?template=new-entry.yml) · [Discussions](https://github.com/orgs/darg-labs/discussions) · [Data (CSV)](data/corpus.csv)
+
+**Part of the Darg Labs physical-AI corpus.** The other six lists: [Robot foundation models](https://github.com/darg-labs/awesome-robot-foundation-models) · [Robot safety](https://github.com/darg-labs/awesome-robot-safety) · [Spatial agent simulation](https://github.com/darg-labs/awesome-spatial-agent-simulation) · [Industrial AI](https://github.com/darg-labs/awesome-industrial-ai) · [Edge robot perception](https://github.com/darg-labs/awesome-edge-robot-perception) · [Warehouse simulation](https://github.com/darg-labs/awesome-warehouse-simulation).
 
 Most robot policies are now trained, or at least tested, in simulation before they touch hardware. A **physics simulator** steps the dynamics of robots and objects, often thousands of copies at once on a GPU. A **learning environment** wraps a simulator with observations, actions, rewards and resets so that reinforcement- or imitation-learning code can use it. A **benchmark** fixes a set of tasks, demonstrations and metrics so that methods can be compared on equal terms. **Sim-to-real** tooling (robot models, controllers, reward design and deployment bridges) narrows the gap between a policy that works in simulation and one that works on a real robot. This list collects open projects in each of these areas, grouped by the kind of robot and task they target, plus learning libraries, datasets, public leaderboards and the papers behind them.
 
 Entries are ordered alphabetically within each section. Entries marked "(maintained by the list authors)" are disclosed in [Disclosure](#disclosure).
+
+**Legend.** Notes in brackets at the end of an entry:
+
+| Note | Meaning |
+|---|---|
+| *(maintained by the list authors)* | A Darg Labs project or list; see [Disclosure](#disclosure). |
+| *(archived)* | The repository is read-only; it is kept as a reference work. |
+| *non-commercial* | The code, weights or data may not be used commercially. Check the terms before use. |
+| *status notes* | For example *alpha release* or *no longer actively developed*: the project's own description of its maintenance. |
 
 ## Contents
 
@@ -23,6 +40,8 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 - [Related lists](#related-lists)
 
 ## Physics engines and simulators
+
+*Engines that step robot and object dynamics, from desktop simulators to GPU-parallel physics.*
 
 - [Brax](https://github.com/google/brax) - JAX library for rigid-body physics simulation on accelerators, with training algorithms such as PPO and SAC that run on the same devices.
 - [Bullet Physics SDK](https://github.com/bulletphysics/bullet3) - C++ library for collision detection and rigid- and soft-body dynamics, distributed with the PyBullet Python module used for robotics and reinforcement-learning simulation.
@@ -43,6 +62,8 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 
 ## Robot learning platforms and environment suites
 
+*Frameworks and APIs that turn simulators into training and evaluation environments across many robots and tasks.*
+
 - [dm_control](https://github.com/google-deepmind/dm_control) - MuJoCo-based Python stack from Google DeepMind with the Control Suite of continuous-control tasks and libraries for composing locomotion and manipulation environments.
 - [Gymnasium](https://github.com/Farama-Foundation/Gymnasium) - Standard Python API for single-agent reinforcement-learning environments, with MuJoCo locomotion reference tasks; the maintained successor to OpenAI Gym.
 - [Gymnasium-Robotics](https://github.com/Farama-Foundation/Gymnasium-Robotics) - MuJoCo robotics environments for Gymnasium, including Fetch arm and Shadow Hand tasks, Adroit, Franka Kitchen and maze navigation.
@@ -53,8 +74,12 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 - [MuJoCo Playground](https://github.com/google-deepmind/mujoco_playground) - Suite of robot environments, reinforcement-learning tasks and hardware workflows from the MuJoCo team, covering locomotion and manipulation in simulation and on real robots.
 - [RoboHive](https://github.com/vikashplus/robohive) - MuJoCo-based framework of robot-learning environments for arms, dexterous hands, quadrupeds and musculoskeletal models, with teleoperation and dataset tools.
 - [RoboVerse](https://github.com/RoboVerseOrg/RoboVerse) - Evaluation framework for robot policies with one evaluator and result schema across MuJoCo and Isaac Sim, defined information-access tiers and a public leaderboard.
+- [rus](https://github.com/darg-labs/rus) - Gymnasium environments in which a policy, either an RL agent or a language-model planner, chooses symbolic skills such as pick, place and navigate, and the reward comes from exact answer-set checks of subgoals and hard rules; part of a Rust robotics runtime (maintained by the list authors).
+- [WareMax](https://github.com/darg-labs/waremax) - Deterministic warehouse simulator and reinforcement-learning benchmark in which a policy dispatches a fleet of mobile robots to pick tasks, with Gymnasium environments, heuristic baselines and an LLM-agent tool interface (maintained by the list authors).
 
 ## Manipulation benchmarks
+
+*Fixed task sets, demonstrations and metrics for arm and hand manipulation.*
 
 - [ARNOLD](https://github.com/arnold-benchmark/arnold) - Benchmark for language-grounded manipulation in Isaac Sim scenes, where tasks require reaching continuous object states such as a fill level or joint angle.
 - [Bi-DexHands](https://github.com/PKU-MARL/DexterousHands) - Isaac Gym collection of bimanual dexterous-hand manipulation tasks with single- and multi-agent reinforcement-learning baselines.
@@ -77,6 +102,8 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 
 ## Navigation and household environments
 
+*Interactive indoor scenes for navigation, rearrangement and instruction following.*
+
 - [AI2-THOR](https://github.com/allenai/ai2thor) - Unity-based interactive household environment with object states and physics, supporting navigation, arm-manipulation and real-world-counterpart (RoboTHOR) agents.
 - [ALFRED](https://github.com/askforalfred/alfred) - Benchmark in AI2-THOR for mapping natural-language instructions and egocentric vision to sequences of household actions.
 - [AllenAct](https://github.com/allenai/allenact) - PyTorch framework for embodied-AI research with support for AI2-THOR, Habitat and MiniGrid environments and baseline models.
@@ -94,6 +121,8 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 - [VLN-CE](https://github.com/jacobkrantz/VLN-CE) - Vision-and-language navigation in continuous environments, which moves the Room-to-Room task into Habitat with low-level actions.
 
 ## Locomotion, humanoids and whole-body control
+
+*Environments and training code for legged robots, humanoids and simulated characters.*
 
 - [ASAP](https://github.com/LeCAR-Lab/ASAP) - Code for aligning simulated and real physics by learning corrective actions from real-robot data, to transfer agile humanoid whole-body skills.
 - [ASE](https://github.com/nv-tlabs/ASE) - Adversarial skill embeddings for training reusable controllers for physically simulated characters in Isaac Gym (NVIDIA non-commercial licence).
@@ -115,12 +144,16 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 
 ## Aerial robots
 
+*Simulators and environments for learning to fly multirotors.*
+
 - [Aerial Gym Simulator](https://github.com/ntnu-arl/aerial_gym_simulator) - Isaac Gym-based simulator for training control and navigation policies for multirotor aerial robots in parallel.
 - [AirSim](https://github.com/microsoft/AirSim) - Unreal Engine simulator for drones and cars with APIs for perception, control and reinforcement-learning research.
 - [Flightmare](https://github.com/uzh-rpg/flightmare) - Quadrotor simulator that pairs a fast dynamics model with a Unity renderer for reinforcement learning and vision-based flight.
 - [gym-pybullet-drones](https://github.com/learnsyslab/gym-pybullet-drones) - PyBullet Gymnasium environments for single- and multi-agent reinforcement learning of quadcopter control.
 
 ## Reinforcement-learning libraries
+
+*Algorithm implementations that plug into the environments above.*
 
 - [CleanRL](https://github.com/vwxyzjn/cleanrl) - Single-file implementations of deep reinforcement-learning algorithms, including PPO variants for Isaac Gym and EnvPool.
 - [DreamerV3](https://github.com/danijar/dreamerv3) - Model-based reinforcement-learning agent that learns a world model and trains behaviour on imagined trajectories.
@@ -135,6 +168,8 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 
 ## Imitation learning and robot policies
 
+*Code and models for learning robot policies from demonstrations.*
+
 - [3D Diffusion Policy](https://github.com/YanjieZe/3D-Diffusion-Policy) - Visuomotor imitation learning that conditions diffusion policies on compact 3D point-cloud representations.
 - [act-plus-plus](https://github.com/MarkFzp/act-plus-plus) - Imitation-learning code for Action Chunking with Transformers, Diffusion Policy and VINN, including the co-training used for Mobile ALOHA.
 - [Diffusion Policy](https://github.com/real-stanford/diffusion_policy) - Visuomotor policy learning that represents robot actions with a conditional denoising diffusion process, with simulated benchmarks and real-robot code.
@@ -146,6 +181,8 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 - [robomimic](https://github.com/ARISE-Initiative/robomimic) - Framework for robot learning from demonstrations with offline-learning algorithms, standardised datasets and robosuite-based benchmarks.
 
 ## Sim-to-real tools and robot models
+
+*Kinematics, robot descriptions, reward design and deployment tools that help a simulated policy run on a real robot.*
 
 - [cuRobo](https://github.com/NVlabs/curobo) - CUDA-accelerated library for robot kinematics, collision checking, inverse kinematics and motion generation.
 - [DrEureka](https://github.com/eureka-research/DrEureka) - Uses large language models to design reward functions and domain-randomisation settings for sim-to-real transfer.
@@ -162,6 +199,8 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 
 ## Datasets
 
+*Demonstration and offline reinforcement-learning datasets.*
+
 - [BridgeData V2](https://rail-berkeley.github.io/bridgedata/) - Dataset of robot-arm manipulation demonstrations across many environments and tasks, for training policies conditioned on goal images or language.
 - [D4RL](https://github.com/Farama-Foundation/D4RL) - Reference environments and datasets for offline reinforcement learning, being migrated to Gymnasium, Gymnasium-Robotics and Minari.
 - [DROID](https://droid-dataset.github.io/) - In-the-wild dataset of teleoperated robot-arm manipulation collected across many buildings and scenes, with policy-learning code.
@@ -172,6 +211,8 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 
 ## Leaderboards and challenges
 
+*Public competitions and rankings with fixed evaluation rules.*
+
 - [BEHAVIOR Challenge](https://behavior.stanford.edu/challenge/) - Challenge on household activities in BEHAVIOR-1K, with a public leaderboard, baselines and evaluation rules.
 - [CALVIN leaderboard](http://calvin.cs.uni-freiburg.de/) - Project page with a leaderboard of results on CALVIN's long-horizon, language-conditioned manipulation chains.
 - [Embodied AI Workshop](https://embodied-ai.org/) - Annual CVPR workshop that collects embodied-AI challenges in navigation, manipulation and rearrangement.
@@ -179,6 +220,8 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 - [RoboArena](https://robo-arena.github.io/) - Distributed real-world evaluation of generalist robot policies, ranked from double-blind pairwise comparisons on DROID robots at several institutions.
 
 ## Papers
+
+*Papers behind the main methods, tools and benchmarks on this list.*
 
 - [BEHAVIOR-1K: A Human-Centered, Embodied AI Benchmark with 1,000 Everyday Activities and Realistic Simulation](https://arxiv.org/abs/2403.09227) - Paper introducing the BEHAVIOR-1K activities and the OmniGibson simulator.
 - [Brax - A Differentiable Physics Engine for Large Scale Rigid Body Simulation](https://arxiv.org/abs/2106.13281) - Paper describing the Brax JAX physics engine and its accelerator-based training pipelines.
@@ -198,6 +241,8 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 
 ## Related lists
 
+*Other curated lists that overlap with this one.*
+
 - [Awesome Embodied Robotics and Agent](https://github.com/zchoi/Awesome-Embodied-Robotics-and-Agent) - Research on embodied AI and robots that use large language models.
 - [Awesome Embodied Vision](https://github.com/ChanganVR/awesome-embodied-vision) - Reading list for embodied vision, navigation and interaction research.
 - [Awesome Embodied VLA/VA/VLN](https://github.com/jonyzhang2023/awesome-embodied-vla-va-vln) - Research on vision-language-action models, vision-language navigation and related embodied AI.
@@ -211,12 +256,16 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 
 ## Disclosure
 
-Entries marked "(maintained by the list authors)" are maintained by Darg Labs, which also maintains this list. They are held to the same inclusion criteria as every other entry and are not given priority in ordering.
+Darg Labs maintains this list and the six other lists in its physical-AI corpus, linked at the top. Entries marked "(maintained by the list authors)" are Darg Labs work: [rus](https://github.com/darg-labs/rus) and [WareMax](https://github.com/darg-labs/waremax), under Robot learning platforms and environment suites, and the sibling list Awesome Warehouse Simulation, under Related lists. They are held to the same inclusion criteria as every other entry and are not given priority in ordering.
 
 ## Contributing
 
-Contributions are welcome. Please read the [contribution guidelines](CONTRIBUTING.md) first.
+Contributions are welcome. Please read the [contribution guidelines](CONTRIBUTING.md) first. To suggest an entry without a pull request, use the [New entry form](https://github.com/darg-labs/awesome-robot-learning-environments/issues/new?template=new-entry.yml). Review and curation tasks that need no code are labelled [good first issue](https://github.com/darg-labs/awesome-robot-learning-environments/issues?q=is%3Aopen+label%3A%22good+first+issue%22) and are on the [Darg Labs roadmap](https://github.com/orgs/darg-labs/projects/1). Questions and ideas are welcome in [Darg Labs Discussions](https://github.com/orgs/darg-labs/discussions), where the [track threads](https://github.com/orgs/darg-labs/discussions/9) group contributor paths by topic.
 
 ## License
 
 To the extent possible under law, the contributors have waived all copyright and related rights to this list under [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/). Linked projects keep their own licences.
+
+---
+
+<sub>A Darg Labs list · Scotland, UK · <a href="https://github.com/darg-labs">github.com/darg-labs</a> · part of the Darg Labs physical-AI corpus</sub>
