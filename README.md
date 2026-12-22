@@ -4,7 +4,7 @@
 
 **A curated list of open source physics simulators, reinforcement- and imitation-learning environments, benchmarks, training frameworks, sim-to-real tools, datasets and papers for embodied and robot learning.**
 
-[![Links](https://github.com/darg-labs/awesome-robot-learning-environments/actions/workflows/links.yml/badge.svg)](https://github.com/darg-labs/awesome-robot-learning-environments/actions/workflows/links.yml)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Links](https://github.com/darg-labs/awesome-robot-learning-environments/actions/workflows/links.yml/badge.svg)](https://github.com/darg-labs/awesome-robot-learning-environments/actions/workflows/links.yml)
 
 [Contents](#contents) · [Disclosure](#disclosure) · [Contributing](#contributing) · [Suggest an entry](https://github.com/darg-labs/awesome-robot-learning-environments/issues/new?template=new-entry.yml) · [Discussions](https://github.com/orgs/darg-labs/discussions) · [Data (CSV)](data/corpus.csv)
 
