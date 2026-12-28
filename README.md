@@ -65,6 +65,7 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 *Frameworks and APIs that turn simulators into training and evaluation environments across many robots and tasks.*
 
 - [dm_control](https://github.com/google-deepmind/dm_control) - MuJoCo-based Python stack from Google DeepMind with the Control Suite of continuous-control tasks and libraries for composing locomotion and manipulation environments.
+- [Faultline](https://github.com/harshahemanth/faultline-robotics) - Regression-testing tool for robot policies in simulation that compares runs and flags side effects (alpha release).
 - [Gymnasium](https://github.com/Farama-Foundation/Gymnasium) - Standard Python API for single-agent reinforcement-learning environments, with MuJoCo locomotion reference tasks; the maintained successor to OpenAI Gym.
 - [Gymnasium-Robotics](https://github.com/Farama-Foundation/Gymnasium-Robotics) - MuJoCo robotics environments for Gymnasium, including Fetch arm and Shadow Hand tasks, Adroit, Franka Kitchen and maze navigation.
 - [Isaac Lab](https://github.com/isaac-sim/IsaacLab) - Framework on Isaac Sim for GPU-parallel robot-learning environments, with reinforcement-learning, imitation-learning and motion-planning workflows for arms, legged robots and humanoids.
