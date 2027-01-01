@@ -237,6 +237,7 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 - [MuJoCo Playground](https://arxiv.org/abs/2502.08844) - Paper describing the MuJoCo Playground environments and their sim-to-real results.
 - [Open X-Embodiment: Robotic Learning Datasets and RT-X Models](https://arxiv.org/abs/2310.08864) - Paper introducing the pooled Open X-Embodiment dataset and cross-robot RT-X models.
 - [Orbit: A Unified Simulation Framework for Interactive Robot Learning Environments](https://arxiv.org/abs/2301.04195) - Paper describing Orbit, the framework that became Isaac Lab.
+- [RoboCasa: Large-Scale Simulation of Everyday Tasks for Generalist Robots](https://arxiv.org/abs/2406.02523) - Evaluates whether manipulation policies can perform everyday tasks across varied kitchen layouts and objects.
 - [What Matters in Learning from Offline Human Demonstrations for Robot Manipulation](https://arxiv.org/abs/2108.03298) - Study behind robomimic of which algorithm and data choices matter when learning manipulation from demonstrations.
 
 ## Related lists
