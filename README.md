@@ -234,6 +234,7 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 - [Learning to Walk in Minutes Using Massively Parallel Deep Reinforcement Learning](https://arxiv.org/abs/2109.11978) - Paper behind legged_gym on training quadruped locomotion with thousands of parallel simulated robots.
 - [LIBERO: Benchmarking Knowledge Transfer for Lifelong Robot Learning](https://arxiv.org/abs/2306.03310) - Paper introducing the LIBERO task suites for lifelong robot learning.
 - [ManiSkill3: GPU Parallelized Robotics Simulation and Rendering for Generalizable Embodied AI](https://arxiv.org/abs/2410.00425) - Paper describing GPU-parallel simulation and rendering in ManiSkill3.
+- [Meta-World: A Benchmark and Evaluation for Multi-Task and Meta Reinforcement Learning](https://arxiv.org/abs/1910.10897) - Uses 50 manipulation tasks to compare how policies learn multiple skills and adapt to new tasks.
 - [MuJoCo Playground](https://arxiv.org/abs/2502.08844) - Paper describing the MuJoCo Playground environments and their sim-to-real results.
 - [Open X-Embodiment: Robotic Learning Datasets and RT-X Models](https://arxiv.org/abs/2310.08864) - Paper introducing the pooled Open X-Embodiment dataset and cross-robot RT-X models.
 - [Orbit: A Unified Simulation Framework for Interactive Robot Learning Environments](https://arxiv.org/abs/2301.04195) - Paper describing Orbit, the framework that became Isaac Lab.
