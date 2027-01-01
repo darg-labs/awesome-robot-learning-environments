@@ -225,6 +225,7 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 
 - [BEHAVIOR-1K: A Human-Centered, Embodied AI Benchmark with 1,000 Everyday Activities and Realistic Simulation](https://arxiv.org/abs/2403.09227) - Paper introducing the BEHAVIOR-1K activities and the OmniGibson simulator.
 - [Brax - A Differentiable Physics Engine for Large Scale Rigid Body Simulation](https://arxiv.org/abs/2106.13281) - Paper describing the Brax JAX physics engine and its accelerator-based training pipelines.
+- [CALVIN: A Benchmark for Language-Conditioned Policy Learning for Long-Horizon Robot Manipulation Tasks](https://arxiv.org/abs/2112.03227) - Tests whether a robot can follow a sequence of language instructions across different tabletop environments.
 - [dm_control: Software and Tasks for Continuous Control](https://arxiv.org/abs/2006.12983) - Paper describing the dm_control software stack and the Control Suite tasks.
 - [Domain Randomization for Transferring Deep Neural Networks from Simulation to the Real World](https://arxiv.org/abs/1703.06907) - Paper showing that randomising simulated visual appearance lets detectors trained only in simulation work on a real robot.
 - [Evaluating Real-World Robot Manipulation Policies in Simulation](https://arxiv.org/abs/2405.05941) - Paper behind SimplerEnv on building simulated evaluations whose results track real-world policy performance.
